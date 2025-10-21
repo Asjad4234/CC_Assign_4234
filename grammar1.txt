@@ -1,0 +1,13 @@
+# Example Grammar for LL(1) and Shift-Reduce Parsing
+# This is a simple arithmetic expression grammar
+
+E -> E + T | T
+T -> T * F | F
+F -> ( E ) | id
+
+# Alternative grammar (after left recursion elimination):
+# E -> T E'
+# E' -> + T E' | ε
+# T -> F T'
+# T' -> * F T' | ε
+# F -> ( E ) | id

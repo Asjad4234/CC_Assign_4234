@@ -1,0 +1,6 @@
+# LL(1) Grammar Example
+# This grammar is already LL(1) compliant
+
+S -> A B
+A -> a | epsilon
+B -> b | epsilon
